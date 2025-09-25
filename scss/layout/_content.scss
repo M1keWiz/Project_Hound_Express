@@ -1,0 +1,154 @@
+@use '../library' as l;
+
+.main__banner {
+    width: 100%;
+    padding: 334px 50px;
+    text-align: center;
+    font-size: 45px;
+    background-image: url('../img/logistics.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    color: l.$font-color;
+    background-position: 10%;
+    transition: background-position 0.5s ease, transform 0.5s ease;
+    &:hover {
+        background-position: 50%;
+        transform: scale(1.05); 
+    }
+    
+    @include l.breakpoint {
+        font-size: 42px;
+        padding: 205px 50px;
+    }
+    @include l.breakpoint2 {
+        font-size: 30px;
+        padding: 150px 50px;
+        
+    }
+    @include l.breakpoint3 {
+        font-size: 22px;
+        padding: 100px 50px;
+    }
+    @include l.breakpoint4 {
+        font-size: 18px;
+        padding: 90px 50px;
+    }
+    @include l.breakpoint5 {
+        font-size: 10px;
+        padding: 60px 50px;
+    }
+ 
+   
+  }
+
+.main__banner2--card1{
+    width: 200px;
+    height: 300px;
+    padding: 50px 50px;
+    background-color: l.$secondary-color;
+    border-radius: l.$card-radius;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    color: l.$font-color;
+    transition: background-position 0.5s ease, transform 0.5s ease;
+    @include l.breakpoint {
+        width: 155px;
+        height: 285px;
+        padding: 50px 50px;
+    
+    }
+    @include l.breakpoint2 {
+        width: 135px;
+        height: 248px;
+        padding: 50px 50px;
+    }
+    @include l.breakpoint3 {
+        width: 120px;
+        height: 220px;
+        padding: 50px 50px;
+    }
+    @include l.breakpoint4 {
+        width: 100px;
+        height: 200px;
+        padding: 50px 50px;
+    }   
+    @include l.breakpoint5 {
+        width: 80px;
+        height: 200px;
+        padding: 50px 50px;
+    }   
+    
+    &:hover {
+        background-position: 50%; 
+        transform: scale(1.05); 
+      }
+
+}  
+
+.main__banner2{
+    width: 100%;
+    background-image: url('../img/Logistics_Supply_Chain.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    background-position: 10%;
+    @include l.grid();
+    padding: 157px;
+}
+
+.main__banner3{
+    width: 100%;
+    padding: 262px 50px;
+    background-image: url('../img/logistic2.webp');
+    background-size: cover;
+    box-sizing: border-box;
+    background-position: 10%;
+    @include l.grid();
+    @include l.breakpoint {
+        padding: 100px 50px;
+    }
+    @include l.breakpoint2 {
+        padding: 80px 50px;
+    }
+    @include l.breakpoint3 {
+        padding: 60px 50px;
+    }
+}
+
+.main__banner4{
+    width: 100%;
+    padding: 50px 50px;
+    background-image: url('../img/logistics-supply.jpg');
+    background-size: cover;
+    box-sizing: border-box;
+    background-position: 10%;
+    @include l.grid(); 
+    
+    @include l.breakpoint {
+        padding: 50px 50px;
+    }   
+
+    @include l.breakpoint2 {
+        padding: 50px 50px;
+    }
+    @include l.breakpoint3 {
+        padding: 50px 50px;
+    }
+    
+
+}
+
+.main__image{
+    width:100%;
+    height: 100%;
+   }
+
+
+footer{       
+    
+    @include l.footer-flex();
+    
+}

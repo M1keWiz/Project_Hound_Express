@@ -1,0 +1,1041 @@
+@charset "UTF-8";
+.card1__form--title {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+@media (max-width: 992px) {
+  .card1__form--title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 800px) {
+  .card1__form--title {
+    font-size: 16px;
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .card1__form--title {
+    font-size: 14px;
+    padding-bottom: 5px;
+  }
+}
+@media (max-width: 450px) {
+  .card1__form--title {
+    font-size: 12px;
+    padding-bottom: 5px;
+  }
+}
+@media (max-width: 300px) {
+  .card1__form--title {
+    font-size: 10px;
+    padding-bottom: 5px;
+  }
+}
+
+.card1__form--label {
+  display: block;
+  font-size: 18px;
+}
+@media (max-width: 992px) {
+  .card1__form--label {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .card1__form--label {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .card1__form--label {
+    font-size: 10px;
+  }
+}
+
+.card1__form--input {
+  border-radius: 6px;
+  width: 100%;
+}
+
+.card1__form--select {
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: block;
+  width: 100%;
+}
+
+.card1__form--button {
+  background-color: rgb(9, 30, 63);
+  color: #eef5f5;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+@media (max-width: 992px) {
+  .error-message {
+    font-size: 11px;
+  }
+}
+@media (max-width: 800px) {
+  .error-message {
+    font-size: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .error-message {
+    font-size: 8px;
+  }
+}
+@media (max-width: 450px) {
+  .error-message {
+    font-size: 6px;
+  }
+}
+@media (max-width: 300px) {
+  .error-message {
+    font-size: 5px;
+  }
+}
+
+#guides-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main__banner3--card2 {
+  background-color: rgb(106, 198, 222);
+  color: #eef5f5;
+  border-radius: 10px;
+  width: 635px;
+  height: 190px;
+  transition: background-position 0.5s ease, transform 0.5s ease;
+}
+@media (max-width: 992px) {
+  .main__banner3--card2 {
+    width: 328px;
+    height: 170px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner3--card2 {
+    width: 300px;
+    height: 150px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner3--card2 {
+    width: 270px;
+    height: 130px;
+  }
+}
+@media (max-width: 450px) {
+  .main__banner3--card2 {
+    width: 240px;
+    height: 120px;
+  }
+}
+@media (max-width: 300px) {
+  .main__banner3--card2 {
+    width: 200px;
+    height: 100px;
+  }
+}
+.main__banner3--card2:hover {
+  background-position: 50%;
+  transform: scale(1.05);
+}
+
+.card2__title {
+  font-size: 25px;
+  padding-bottom: 30px;
+  padding-top: 5px;
+  padding-left: 10px;
+}
+@media (max-width: 992px) {
+  .card2__title {
+    font-size: 23px;
+  }
+}
+@media (max-width: 800px) {
+  .card2__title {
+    font-size: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .card2__title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 450px) {
+  .card2__title {
+    font-size: 16px;
+  }
+}
+@media (max-width: 300px) {
+  .card2__title {
+    font-size: 11px;
+  }
+}
+
+.card2__label {
+  font-size: 20px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+}
+@media (max-width: 992px) {
+  .card2__label {
+    font-size: 18px;
+  }
+}
+@media (max-width: 800px) {
+  .card2__label {
+    font-size: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .card2__label {
+    font-size: 14px;
+  }
+}
+@media (max-width: 450px) {
+  .card2__label {
+    font-size: 12px;
+  }
+}
+@media (max-width: 300px) {
+  .card2__label {
+    font-size: 9px;
+  }
+}
+
+.main__banner--card3 {
+  background-color: rgb(106, 198, 222);
+  color: #eef5f5;
+  border-radius: 10px;
+  width: 900px;
+  height: 604px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 8px;
+  transition: background-position 0.5s ease, transform 0.5s ease;
+}
+@media (max-width: 992px) {
+  .main__banner--card3 {
+    width: 699px;
+    height: 450px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner--card3 {
+    width: 544px;
+    height: 255px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner--card3 {
+    width: 507px;
+    height: 164px;
+  }
+}
+@media (max-width: 450px) {
+  .main__banner--card3 {
+    width: 400px;
+    height: 150px;
+  }
+}
+@media (max-width: 300px) {
+  .main__banner--card3 {
+    width: 334px;
+    height: 138px;
+  }
+}
+.main__banner--card3:hover {
+  background-position: 50%;
+  transform: scale(1.05);
+}
+
+.card3__table caption {
+  padding-bottom: 10px;
+}
+@media (max-width: 992px) {
+  .card3__table caption {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .card3__table caption {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .card3__table caption {
+    font-size: 10px;
+  }
+}
+@media (max-width: 450px) {
+  .card3__table caption {
+    font-size: 8px;
+  }
+}
+@media (max-width: 300px) {
+  .card3__table caption {
+    font-size: 6px;
+  }
+}
+.card3__table th {
+  padding-left: 23px;
+  padding-right: 8px;
+  table-layout: auto;
+  border-collapse: collapse;
+  border: 3px solid rgb(9, 30, 63);
+}
+@media (max-width: 992px) {
+  .card3__table th {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .card3__table th {
+    font-size: 9px;
+  }
+}
+@media (max-width: 600px) {
+  .card3__table th {
+    font-size: 7px;
+  }
+}
+@media (max-width: 450px) {
+  .card3__table th {
+    font-size: 5px;
+  }
+}
+@media (max-width: 300px) {
+  .card3__table th {
+    font-size: 3px;
+  }
+}
+.card3__table td {
+  padding-left: 8px;
+  padding-right: 8px;
+  border: 3px solid rgb(9, 30, 63);
+  text-align: center;
+}
+@media (max-width: 992px) {
+  .card3__table td {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .card3__table td {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .card3__table td {
+    font-size: 10px;
+  }
+}
+@media (max-width: 450px) {
+  .card3__table td {
+    font-size: 8px;
+  }
+}
+@media (max-width: 300px) {
+  .card3__table td {
+    font-size: 6px;
+  }
+}
+.card3__table .update-status-btn, .card3__table .view-history-btn {
+  background-color: rgb(9, 30, 63);
+  color: #eef5f5;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+@media (max-width: 992px) {
+  .card3__table .update-status-btn, .card3__table .view-history-btn {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}
+@media (max-width: 800px) {
+  .card3__table .update-status-btn, .card3__table .view-history-btn {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}
+@media (max-width: 600px) {
+  .card3__table .update-status-btn, .card3__table .view-history-btn {
+    font-size: 8px;
+    padding: 2px 4px;
+  }
+}
+@media (max-width: 450px) {
+  .card3__table .update-status-btn, .card3__table .view-history-btn {
+    font-size: 6px;
+    padding: 2px 4px;
+  }
+}
+@media (max-width: 300px) {
+  .card3__table .update-status-btn, .card3__table .view-history-btn {
+    font-size: 5px;
+    padding: 1px 2px;
+  }
+}
+.card3__table .view-history-btn {
+  margin-left: 5px;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.header {
+  background-color: rgb(9, 30, 63);
+  padding-top: 13px;
+  padding-bottom: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  width: 250px;
+}
+@media (max-width: 992px) {
+  .header__logo {
+    width: 200px;
+  }
+}
+@media (max-width: 800px) {
+  .header__logo {
+    width: 150px;
+  }
+}
+@media (max-width: 600px) {
+  .header__logo {
+    width: 120px;
+  }
+}
+@media (max-width: 450px) {
+  .header__logo {
+    width: 100px;
+  }
+}
+@media (max-width: 300px) {
+  .header__logo {
+    width: 80px;
+  }
+}
+
+.header__nav {
+  width: 10px;
+  flex: 1 1 auto;
+  gap: 10px;
+}
+
+.header__link {
+  color: #eef5f5;
+  text-decoration: none;
+  padding-right: 8px;
+}
+@media (max-width: 992px) {
+  .header__link {
+    font-size: 15px;
+    padding-right: 6px;
+  }
+}
+@media (max-width: 800px) {
+  .header__link {
+    font-size: 12px;
+    padding-right: 4px;
+  }
+}
+@media (max-width: 600px) {
+  .header__link {
+    font-size: 10px;
+    padding-right: 2px;
+  }
+}
+@media (max-width: 450px) {
+  .header__link {
+    font-size: 4px;
+    padding-right: 1px;
+  }
+}
+@media (max-width: 300px) {
+  .header__link {
+    font-size: 4px;
+    padding-right: 0px;
+  }
+}
+
+.header__title {
+  color: #eef5f5;
+  width: 100%;
+  padding-bottom: 14px;
+  font-size: 30px;
+}
+@media (max-width: 992px) {
+  .header__title {
+    font-size: 25px;
+  }
+}
+@media (max-width: 800px) {
+  .header__title {
+    font-size: 18px;
+    padding-bottom: 8px;
+  }
+}
+@media (max-width: 600px) {
+  .header__title {
+    font-size: 15px;
+    padding-bottom: 3px;
+  }
+}
+@media (max-width: 450px) {
+  .header__title {
+    font-size: 8px;
+    padding-bottom: 2px;
+  }
+}
+@media (max-width: 300px) {
+  .header__title {
+    font-size: 10px;
+    padding-bottom: 1px;
+  }
+}
+
+.header__login {
+  color: #eef5f5;
+  cursor: pointer;
+}
+@media (max-width: 992px) {
+  .header__login {
+    font-size: 14px;
+  }
+}
+@media (max-width: 800px) {
+  .header__login {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .header__login {
+    font-size: 10px;
+  }
+}
+@media (max-width: 450px) {
+  .header__login {
+    font-size: 8px;
+    padding-bottom: px;
+  }
+}
+@media (max-width: 300px) {
+  .header__login {
+    font-size: 6px;
+  }
+}
+
+@media (max-width: 992px) {
+  .header__login--image {
+    width: 20px;
+  }
+}
+@media (max-width: 800px) {
+  .header__login--image {
+    width: 15px;
+  }
+}
+@media (max-width: 600px) {
+  .header__login--image {
+    width: 10px;
+  }
+}
+@media (max-width: 450px) {
+  .header__login--image {
+    width: 8px;
+  }
+}
+@media (max-width: 300px) {
+  .header__login--image {
+    width: 6px;
+  }
+}
+
+.footer__logo {
+  width: 250px;
+}
+@media (max-width: 992px) {
+  .footer__logo {
+    width: 200px;
+  }
+}
+@media (max-width: 800px) {
+  .footer__logo {
+    width: 150px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__logo {
+    width: 120px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__logo {
+    width: 100px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__logo {
+    width: 80px;
+  }
+}
+
+.footer__social--link {
+  padding-left: 173px;
+}
+@media (max-width: 800px) {
+  .footer__social--link {
+    padding-left: 130px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__social--link {
+    padding-left: 80px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__social--link {
+    padding-left: 70px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__social--link {
+    padding-left: 40px;
+  }
+}
+
+.footer__social--image {
+  width: 30px;
+  padding-bottom: 5px;
+}
+@media (max-width: 992px) {
+  .footer__social--image {
+    width: 25px;
+  }
+}
+@media (max-width: 800px) {
+  .footer__social--image {
+    width: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__social--image {
+    width: 15px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__social--image {
+    width: 10px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__social--image {
+    width: 8px;
+  }
+}
+
+.footer__social--small {
+  text-align: center;
+  color: rgb(106, 198, 222);
+}
+@media (max-width: 992px) {
+  .footer__social--small {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .footer__social--small {
+    font-size: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__social--small {
+    font-size: 8px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__social--small {
+    font-size: 6px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__social--small {
+    font-size: 4px;
+  }
+}
+
+.footer__social--terms {
+  text-decoration: none;
+  text-align: center;
+  color: rgb(106, 198, 222);
+  padding-left: 137px;
+}
+@media (max-width: 992px) {
+  .footer__social--terms {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .footer__social--terms {
+    font-size: 10px;
+    padding-left: 100px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__social--terms {
+    font-size: 8px;
+    padding-left: 70px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__social--terms {
+    font-size: 6px;
+    padding-left: 60px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__social--terms {
+    font-size: 4px;
+    padding-left: 30px;
+  }
+}
+
+.footer__phone {
+  color: rgb(106, 198, 222);
+}
+.footer__phone p {
+  padding-right: 15px;
+}
+@media (max-width: 992px) {
+  .footer__phone p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .footer__phone p {
+    font-size: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .footer__phone p {
+    font-size: 8px;
+  }
+}
+@media (max-width: 450px) {
+  .footer__phone p {
+    font-size: 6px;
+  }
+}
+@media (max-width: 300px) {
+  .footer__phone p {
+    font-size: 4px;
+  }
+}
+.footer__phone a {
+  text-decoration: none;
+  color: rgb(106, 198, 222);
+}
+
+.main__banner {
+  width: 100%;
+  padding: 334px 50px;
+  text-align: center;
+  font-size: 45px;
+  background-image: url("../img/logistics.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-sizing: border-box;
+  color: #eef5f5;
+  background-position: 10%;
+  transition: background-position 0.5s ease, transform 0.5s ease;
+}
+.main__banner:hover {
+  background-position: 50%;
+  transform: scale(1.05);
+}
+@media (max-width: 992px) {
+  .main__banner {
+    font-size: 42px;
+    padding: 205px 50px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner {
+    font-size: 30px;
+    padding: 150px 50px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner {
+    font-size: 22px;
+    padding: 100px 50px;
+  }
+}
+@media (max-width: 450px) {
+  .main__banner {
+    font-size: 18px;
+    padding: 90px 50px;
+  }
+}
+@media (max-width: 300px) {
+  .main__banner {
+    font-size: 10px;
+    padding: 60px 50px;
+  }
+}
+
+.main__banner2--card1 {
+  width: 200px;
+  height: 300px;
+  padding: 50px 50px;
+  background-color: rgb(106, 198, 222);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  color: #eef5f5;
+  transition: background-position 0.5s ease, transform 0.5s ease;
+}
+@media (max-width: 992px) {
+  .main__banner2--card1 {
+    width: 155px;
+    height: 285px;
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner2--card1 {
+    width: 135px;
+    height: 248px;
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner2--card1 {
+    width: 120px;
+    height: 220px;
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 450px) {
+  .main__banner2--card1 {
+    width: 100px;
+    height: 200px;
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 300px) {
+  .main__banner2--card1 {
+    width: 80px;
+    height: 200px;
+    padding: 50px 50px;
+  }
+}
+.main__banner2--card1:hover {
+  background-position: 50%;
+  transform: scale(1.05);
+}
+
+.main__banner2 {
+  width: 100%;
+  background-image: url("../img/Logistics_Supply_Chain.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-sizing: border-box;
+  background-position: 10%;
+  display: grid;
+  justify-content: center;
+  gap: 20px;
+  padding: 157px;
+}
+
+.main__banner3 {
+  width: 100%;
+  padding: 262px 50px;
+  background-image: url("../img/logistic2.webp");
+  background-size: cover;
+  box-sizing: border-box;
+  background-position: 10%;
+  display: grid;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 992px) {
+  .main__banner3 {
+    padding: 100px 50px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner3 {
+    padding: 80px 50px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner3 {
+    padding: 60px 50px;
+  }
+}
+
+.main__banner4 {
+  width: 100%;
+  padding: 50px 50px;
+  background-image: url("../img/logistics-supply.jpg");
+  background-size: cover;
+  box-sizing: border-box;
+  background-position: 10%;
+  display: grid;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 992px) {
+  .main__banner4 {
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 800px) {
+  .main__banner4 {
+    padding: 50px 50px;
+  }
+}
+@media (max-width: 600px) {
+  .main__banner4 {
+    padding: 50px 50px;
+  }
+}
+
+.main__image {
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Estilos del modal */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed; /* Mantiene el modal en su lugar en la pantalla */
+  z-index: 1000; /* Se asegura de que esté encima de otros elementos */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Fondo oscurecido */
+  /*display: flex; /* Centra el contenido */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contenido del modal */
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border: solid 1px #888;
+  width: 80%; /* Ancho del modal */
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* Cabecera del modal */
+.modal-header {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Botón de cierre */
+.close-btn {
+  color: #aaa;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: #000;
+  text-decoration: none;
+}
+
+/* Cuerpo del modal */
+.modal-body ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.modal-body li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Reutiliza los estilos .modal y .modal-content */
+.form-select, .modal-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.form-select {
+  border: 1px solid #ccc;
+}
+
+.modal-button {
+  background-color: #007BFF;
+  color: #eef5f5;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-button:hover {
+  background-color: #0056b3;
+}
+
+.close-btn-status {
+  color: #aaa;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn-status:hover,
+.close-btn-status:focus {
+  color: #000;
+  text-decoration: none;
+}/*# sourceMappingURL=main.css.map */

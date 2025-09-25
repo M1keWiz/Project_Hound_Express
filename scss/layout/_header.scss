@@ -1,0 +1,136 @@
+@use '../library' as l;
+
+body{
+    font-family: l.$font-family;
+}
+
+
+.header{
+    background-color: l.$primary-color;
+    
+       
+    
+    
+    @include l.header-flex();
+}
+
+.header__logo{
+    width: 250px;
+    @include l.breakpoint {
+        width: 200px;
+    }
+    @include l.breakpoint2 {
+        width: 150px;
+    }
+    @include l.breakpoint3 {
+        width: 120px;
+    }
+    @include l.breakpoint4 {
+        width: 100px;
+    }
+    @include l.breakpoint5 {
+        width: 80px;
+    }
+}
+
+.header__nav{
+    width: 10px;
+    flex: 1 1 auto;
+    
+    gap: 10px;
+    
+    
+}
+
+.header__link{
+    color: l.$font-color;
+    text-decoration: none;
+    padding-right: 8px;
+        @include l.breakpoint {
+            font-size: 15px;
+            padding-right: 6px;
+        }
+        @include l.breakpoint2 {
+            font-size: 12px;
+            padding-right: 4px;
+        }
+        @include l.breakpoint3 {
+            font-size: 10px;
+            padding-right: 2px;
+        }
+        @include l.breakpoint4 {
+            font-size: 4px;
+            padding-right: 1px;
+        }
+        @include l.breakpoint5 {
+            font-size: 4px;
+            padding-right: 0px;
+        }
+    }
+
+.header__title{
+        color: l.$font-color;
+        width: 100%;
+        padding-bottom: 14px;
+        font-size: 30px;
+        @include l.breakpoint {
+            
+            font-size: 25px;
+        }
+        @include l.breakpoint2 {
+            
+            font-size: 18px;
+            padding-bottom: 8px;
+        }
+        @include l.breakpoint3 {
+            font-size: 15px;
+            padding-bottom: 3px;
+        }
+        @include l.breakpoint4 {
+            font-size: 8px;
+            padding-bottom: 2px;
+        }
+        @include l.breakpoint5 {
+            font-size: 10px;
+            padding-bottom: 1px;
+        }
+    }
+.header__login{
+        color: l.$font-color;
+        cursor: pointer;
+        @include l.breakpoint {
+            font-size: 14px;
+        }
+        @include l.breakpoint2 {
+            font-size: 12px;
+        }
+        @include l.breakpoint3 {
+            font-size: 10px;
+        }
+        @include l.breakpoint4 {
+            font-size: 8px;
+            padding-bottom: px;
+        }
+        @include l.breakpoint5 {
+            font-size: 6px;
+        }
+        
+    }
+
+.header__login--image{
+        @include l.breakpoint {
+            width: 20px;
+        }
+        @include l.breakpoint2 {
+            width: 15px;
+        }
+        @include l.breakpoint3 {
+            width: 10px;
+        }
+        @include l.breakpoint4 {
+            width: 8px;
+        }
+        @include l.breakpoint5 {
+            width: 6px;
+        }
+    }

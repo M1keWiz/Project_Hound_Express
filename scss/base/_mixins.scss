@@ -1,0 +1,47 @@
+@mixin header-flex(){
+    padding-top: 13px;
+    padding-bottom: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin footer-flex(){
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin grid{
+    display: grid;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+@mixin breakpoint{
+    @media (max-width: 992px) {
+        @content;
+    }
+}
+@mixin breakpoint2{
+    @media (max-width: 800px) {
+        @content;
+    }
+}
+
+@mixin breakpoint3{
+    @media (max-width: 600px) {
+        @content;
+    }
+}
+@mixin breakpoint4{
+    @media (max-width: 450px) {
+        @content;
+    }
+}
+@mixin breakpoint5{
+    @media (max-width: 300px) {
+        @content;
+    }
+}

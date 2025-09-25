@@ -1,0 +1,40 @@
+@use '../library' as l;
+
+/* Reutiliza los estilos .modal y .modal-content */
+.form-select, .modal-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.form-select {
+  border: l.$modal-border-bottom;
+}
+
+.modal-button {
+  background-color: l.$modal-btn-color;
+  color: l.$font-color;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-button:hover {
+  background-color: l.$modal-btn-hover-color;
+}
+
+.close-btn-status{
+  color: l.$close-btn-color;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn-status:hover,
+.close-btn-status:focus {
+  color: l.$close-btn-hover-color;
+  text-decoration: none;
+}
